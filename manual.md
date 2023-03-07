@@ -13,7 +13,7 @@ ruby install.rb
 # uninstall
 ruby uninstall.rb
 
-# Use Vim-Plug.
+# Use Vim-Plug, :PlugInstall exec after Neovim/Vim restart.
 Plug 'takkii/real'
 ```
 
