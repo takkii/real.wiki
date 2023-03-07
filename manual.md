@@ -1,25 +1,20 @@
-### 環境構築
+### env
 
 ```markdown
 cd $HOME
 
-# 本体
+# repo
 git clone git@github.com:takkii/real.git
-
-# 辞書
 git clone git@github.com:takkii/config.git
 
-# 本体に移動
-cd real
-
-# インストール (configレポジトリ + 依存ライブラリ)
+# install
 ruby install.rb
 
-# アンインストール (configレポジトリ + 依存ライブラリ)
+# uninstall
 ruby uninstall.rb
 
 # Use Vim-Plug.
 Plug 'takkii/real'
 ```
 
-_以上_
+_END_
