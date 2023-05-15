@@ -5,8 +5,10 @@
 ```markdown
 cd $HOME
 
-# repo
+# See config when changing PATH.
 git clone git@github.com:takkii/config.git
+
+# There is an autorun file in the repository.
 git clone git@github.com:takkii/real.git
 
 cd real
