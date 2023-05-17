@@ -27,4 +27,4 @@ Plug 'takkii/real'
 Plug 'takkii/config'
 ```
 
-_END_
+※ 更新履歴 : 2023/05/17
