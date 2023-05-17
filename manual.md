@@ -22,8 +22,9 @@ ruby uninstall.rb
 # Create real_log folder, Log when real crashes.
 ruby log_folder.rb
 
-# Use Vim-Plug, :PlugInstall exec after Neovim/Vim restart.
+# Use Vim-Plug, This Config Folder PATH is Neovim ENV only.
 Plug 'takkii/real'
+Plug 'takkii/config'
 ```
 
 _END_
