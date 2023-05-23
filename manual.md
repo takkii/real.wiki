@@ -26,7 +26,7 @@ ruby log_folder.rb
 Plug 'takkii/real'
 Plug 'takkii/config'
 
-※ Search Two PATH, Home Folder and vim-plug to Neovim env.
+※ Config in load.yml. Search Two PATH, Home Folder and vim-plug to Neovim env.
 ```
 
 ※ 更新履歴 : 2023/05/23
