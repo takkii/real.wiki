@@ -1,4 +1,4 @@
-### env
+### Env
 
 > This is deoplete plugins.
 
@@ -29,4 +29,4 @@ Plug 'takkii/config'
 ※ Config in load.yml. Search Two PATH, Home Folder and vim-plug to Neovim env.
 ```
 
-※ 更新履歴 : 2023/05/23
+※ Update Logs: 2023/05/25
