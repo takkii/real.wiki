@@ -5,7 +5,7 @@
 ```markdown
 cd $HOME
 
-# See config when changing PATH.
+# Set the config when adding a list with a csv file.
 git clone git@github.com:takkii/config.git
 
 # There is an autorun file in the repository.
