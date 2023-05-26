@@ -31,4 +31,4 @@ Plug 'takkii/config'
 ※ Config in load.yml. Search Two PATH, Home Folder and vim-plug to Neovim env.
 ```
 
-※ Update Logs: 2023/05/25
+※ Update Logs: 2023/05/26
