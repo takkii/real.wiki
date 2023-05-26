@@ -2,6 +2,8 @@
 
 > Unofficial Rubyist's, Deoplete plugins.
 
+![real_complete](https://github.com/takkii/photo/blob/main/images/real_deoplete.gif)
+
 ```markdown
 cd $HOME
 
