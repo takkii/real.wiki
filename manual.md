@@ -1,6 +1,6 @@
 ### Env
 
-> This is deoplete plugins.
+> Unofficial Rubyist's, Deoplete plugins.
 
 ```markdown
 cd $HOME
