@@ -4,7 +4,7 @@
 
 ![real_complete](https://github.com/takkii/photo/blob/main/images/real_deoplete.gif)
 
-※ real-time → ruby-complete changes.
+※ real-time → ruby-complete to changes.
 
 ```markdown
 cd $HOME
