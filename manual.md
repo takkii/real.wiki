@@ -4,6 +4,8 @@
 
 > raise, python version below 3.5.
 
+※ When using Python4, do a user test and then update the conditional expression.
+
 ![real_complete](https://github.com/takkii/photo/blob/main/images/real_deoplete.gif)
 
 ※ real-time → ruby-complete to changes.
