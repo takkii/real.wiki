@@ -2,6 +2,8 @@
 
 > Unofficial Rubyist's, Deoplete plugins.
 
+> raise, less than python version 3.5.
+
 ![real_complete](https://github.com/takkii/photo/blob/main/images/real_deoplete.gif)
 
 ※ real-time → ruby-complete to changes.
