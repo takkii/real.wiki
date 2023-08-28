@@ -4,7 +4,7 @@
 
 > raise, python version below 3.5.
 
-※ When using Python4, do a user test and then update the conditional expression.
+※ When supporting Python4, we will update the conditional branch after doing the user test.
 
 ![real_complete](https://github.com/takkii/photo/blob/main/images/real_deoplete.gif)
 
