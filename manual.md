@@ -10,6 +10,14 @@
 
 ※ real-time → ruby-complete to changes.
 
+> :h real@ja
+
+Show Japanese help
+
+> :h real@en
+
+Show English help
+
 ```markdown
 cd $HOME
 
