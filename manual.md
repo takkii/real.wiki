@@ -10,7 +10,7 @@
 
 ※ When supporting Python4, we will update the conditional branch after doing the user test.
 
-![real_complete](https://github.com/takkii/photo/blob/main/images/real_deoplete.gif)
+![real_ruby_method](https://github.com/takkii/photo/blob/main/images/real_ruby_method.gif)
 
 ※ real-time → ruby-complete → ruby-method to changes.
 
