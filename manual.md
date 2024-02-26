@@ -6,7 +6,7 @@
 
 > UNIX environment is recommended, support pynvim 0.5.0.
 
-> config project no longer depends on real.
+> real project no longer depends on config project.
 
 ※ When supporting Python4, we will update the conditional branch after doing the user test.
 
