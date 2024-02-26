@@ -30,6 +30,9 @@ Show Japanese help
 # Use Vim-Plug, Please :PlugInstall
 Plug 'takkii/real'
 
+# init.vim
+set runtimepath+=~/real
+
 # create a word list.
 cd ./.neovim/plugged/real/dict/
 ruby ./ruby_method.rb
