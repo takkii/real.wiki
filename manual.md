@@ -33,6 +33,9 @@ Plug 'takkii/real'
 # init.vim
 set runtimepath+=~/real
 
+# In real project.
+pip3 install -r .\requirements.txt
+
 # create a word list.
 cd ./.neovim/plugged/real/dict/
 ruby ./ruby_method.rb
@@ -48,9 +51,6 @@ ruby ./dev/move.rb
 
 # Develop env (dictionary delete)
 ruby ./dev/remove.rb
-
-# In real project.
-pip3 install -r .\requirements.txt
 ```
 
 ※ Update Logs: 2024/02/26
