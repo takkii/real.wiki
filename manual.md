@@ -1,7 +1,5 @@
 ### Env
 
-> Unofficial Rubyist's, Deoplete plugins.
-
 > raise, python version below 3.5.
 
 ※ When supporting Python4, we will update the conditional branch after doing the user test.
