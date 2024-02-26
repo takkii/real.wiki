@@ -26,15 +26,12 @@ Show Japanese help
 # Use Vim-Plug, Please :PlugInstall
 Plug 'takkii/real'
 
-# create a word list
+# create a word list.
 cd ./.neovim/plugged/real/dict/
 ruby ./ruby_method.rb
 
-# install
-ruby ./tools/install.rb
-
-# uninstall
-ruby ./tools/uninstall.rb
+# In real project.
+pip3 install -r .\requirements.txt
 
 # Create real_log folder, Log when real crashes.
 ruby ./tools/log_folder.rb
