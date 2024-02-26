@@ -34,7 +34,7 @@ Plug 'takkii/real'
 set runtimepath+=~/real
 
 # In real project.
-pip3 install -r .\requirements.txt
+pip3 install -r requirements.txt
 
 # create a word list.
 cd ./.neovim/plugged/real/dict/
