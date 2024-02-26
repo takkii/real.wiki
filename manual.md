@@ -30,7 +30,11 @@ Show Japanese help
 # Use Vim-Plug, Please :PlugInstall
 Plug 'takkii/real'
 
-# init.vim
+# development mode.
+cd $HOME
+git clone git@github.com:takkii/real.git
+
+# Add, init.vim
 set runtimepath+=~/real
 
 # In real project.
