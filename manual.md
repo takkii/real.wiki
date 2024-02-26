@@ -30,6 +30,13 @@ Show Japanese help
 # Use Vim-Plug, Please :PlugInstall
 Plug 'takkii/real'
 
+# create a word list.
+cd ./.neovim/plugged/real/dict/
+ruby ./ruby_method.rb
+
+# Create log folder
+ruby ./tools/log_folder.rb
+
 # development mode.
 cd $HOME
 git clone git@github.com:takkii/real.git
@@ -39,13 +46,6 @@ set runtimepath+=~/real
 
 # In real project.
 pip3 install -r requirements.txt
-
-# create a word list.
-cd ./.neovim/plugged/real/dict/
-ruby ./ruby_method.rb
-
-# Create log folder
-ruby ./tools/log_folder.rb
 
 # Develop env (dictionary generate)
 ruby ./dev/copy_install.rb
