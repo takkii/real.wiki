@@ -14,7 +14,7 @@ Show Japanese help
 
 > :h real@en
 
-Show English help
+Show English help v1.0.0
 
 ```markdown
 cd $HOME
