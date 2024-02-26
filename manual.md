@@ -1,6 +1,6 @@
 ### Env
 
-> raise, python 3.4 and below, 4.x or less
+> raise, python 3.4 and below, 4.x or higher.
 
 ※ When supporting Python4, we will update the conditional branch after doing the user test.
 
