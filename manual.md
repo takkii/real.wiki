@@ -34,11 +34,20 @@ Plug 'takkii/real'
 cd ./.neovim/plugged/real/dict/
 ruby ./ruby_method.rb
 
+# Create log folder
+ruby ./tools/log_folder.rb
+
+# Develop env (dictionary generate)
+ruby ./dev/copy_install.rb
+
+# Develop env (dictionary move)
+ruby ./dev/move.rb
+
+# Develop env (dictionary delete)
+ruby ./dev/remove.rb
+
 # In real project.
 pip3 install -r .\requirements.txt
-
-# Create real_log folder, Log when real crashes.
-ruby ./tools/log_folder.rb
 ```
 
 ※ Update Logs: 2024/02/26
