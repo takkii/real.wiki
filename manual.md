@@ -10,7 +10,7 @@
 
 ![real_complete](https://github.com/takkii/photo/blob/main/images/real_deoplete.gif)
 
-※ real-time → ruby-complete to changes.
+※ real-time → ruby-complete → ruby-method to changes.
 
 > :h real@ja
 
@@ -21,15 +21,9 @@ Show Japanese help
 #### Show English help
 
 ```markdown
-cd $HOME
-
-# Set the config when adding a list with a csv file.
-git clone git@github.com:takkii/config.git
-
-# There is an autorun file in the repository.
-git clone git@github.com:takkii/real.git
-
-cd real
+# create a word list
+cd ./.neovim/plugged/real/dict/
+ruby ./ruby_method.rb
 
 # install
 ruby ./tools/install.rb
@@ -42,9 +36,6 @@ ruby ./tools/log_folder.rb
 
 # Use Vim-Plug.
 Plug 'takkii/real'
-Plug 'takkii/config'
-
-※ Config in load.yml. Search Two PATH, Home Folder and vim-plug to Neovim env.
 ```
 
 ※ Update Logs: 2024/02/26
