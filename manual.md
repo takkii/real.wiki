@@ -2,6 +2,8 @@
 
 > raise, python 3.4 and below, 4.x or higher.
 
+> ported, pake and pake.py from the go_straight project.
+
 ※ When supporting Python4, we will update the conditional branch after doing the user test.
 
 ![real_complete](https://github.com/takkii/photo/blob/main/images/real_deoplete.gif)
@@ -14,7 +16,7 @@ Show Japanese help
 
 > :h real@en
 
-Show English help v1.0.0
+#### Show English help
 
 ```markdown
 cd $HOME
@@ -28,13 +30,13 @@ git clone git@github.com:takkii/real.git
 cd real
 
 # install
-ruby install.rb
+ruby ./tools/install.rb
 
 # uninstall
-ruby uninstall.rb
+ruby ./tools/uninstall.rb
 
 # Create real_log folder, Log when real crashes.
-ruby log_folder.rb
+ruby ./tools/log_folder.rb
 
 # Use Vim-Plug.
 Plug 'takkii/real'
@@ -43,4 +45,4 @@ Plug 'takkii/config'
 ※ Config in load.yml. Search Two PATH, Home Folder and vim-plug to Neovim env.
 ```
 
-※ Update Logs: 2023/05/26
+※ Update Logs: 2024/02/26
