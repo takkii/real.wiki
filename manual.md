@@ -8,6 +8,8 @@
 
 > real project no longer depends on config project.
 
+> real is independent project.
+
 ※ When supporting Python4, we will update the conditional branch after doing the user test.
 
 ![real_ruby_method](https://github.com/takkii/photo/blob/main/images/real_ruby_method.gif)
