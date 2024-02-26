@@ -21,6 +21,9 @@ Show Japanese help
 #### Show English help
 
 ```markdown
+# Use Vim-Plug, Please :PlugInstall
+Plug 'takkii/real'
+
 # create a word list
 cd ./.neovim/plugged/real/dict/
 ruby ./ruby_method.rb
@@ -33,9 +36,6 @@ ruby ./tools/uninstall.rb
 
 # Create real_log folder, Log when real crashes.
 ruby ./tools/log_folder.rb
-
-# Use Vim-Plug.
-Plug 'takkii/real'
 ```
 
 ※ Update Logs: 2024/02/26
