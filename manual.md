@@ -36,8 +36,6 @@ _$HOME/real, PATH._
 
 Created, help tag manually.
 
-#### Show English help
-
 ```markdown
 # Use Vim-Plug, Please :PlugInstall
 Plug 'takkii/real'
