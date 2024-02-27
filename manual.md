@@ -28,7 +28,7 @@ Show English help
 
 > :helptags ~/real/doc
 
-# $HOME/real, PATH.
+_$HOME/real, PATH._
 
 Created, help tag manually.
 
