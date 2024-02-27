@@ -16,7 +16,7 @@
 ・realは独立したプロジェクトです。
 ```
 
-※Python4対応時、ユーザーテストを行った上で条件分岐を更新いたします。
+※ Python4対応時、ユーザーテストを行った上で更新いたします。
 
 ![real_ruby_method](https://github.com/takkii/photo/blob/main/images/real_ruby_method.gif)
 
