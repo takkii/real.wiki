@@ -58,7 +58,7 @@ ruby ./tools/log_folder.rb
 cd $HOME
 git clone git@github.com:takkii/real.git
 
-# init.vimに追加
+# init.vim等に追加
 set runtimepath+=~/real
 
 # realプロジェクト内で依存ライブラリ解消
