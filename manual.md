@@ -1,3 +1,7 @@
+<div align="right">
+   <p>Select Language / English / <a href="https://github.com/takkii/real/wiki/Japanese">Japanese</a></p>
+</div>
+
 ### Specification
 
 ```markdown
