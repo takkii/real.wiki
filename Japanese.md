@@ -38,8 +38,10 @@ _$HOME/real, PATH._
 
 手動でヘルプタグを作成します。
 
+#### Vim-Plugを使用、ユーザ向け 
+
 ```markdown
-# Vim-Plugを使用, :PlugInstallを実行してください。
+# :PlugInstallを実行してください。
 Plug 'takkii/real'
 
 # 単語リストを生成します。
@@ -48,8 +50,11 @@ ruby ./ruby_method.rb
 
 # ログフォルダーを作成します。
 ruby ./tools/log_folder.rb
+```
 
-# 開発者用
+#### 開発者用
+
+```markdown
 cd $HOME
 git clone git@github.com:takkii/real.git
 
