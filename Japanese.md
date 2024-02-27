@@ -38,10 +38,10 @@ _$HOME/real, PATH._
 
 手動でヘルプタグを作成します。
 
-#### Vim-Plugを使用、ユーザ向け 
+#### ユーザ向け 
 
 ```markdown
-# :PlugInstallを実行してください。
+# init.vim等に追加後、:PlugInstallを実行。
 Plug 'takkii/real'
 
 # 単語リストを生成します。
