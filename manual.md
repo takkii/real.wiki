@@ -24,6 +24,12 @@ Show Japanese help
 
 > :h real@en
 
+Show English help
+
+> :helptags ~/real/doc
+
+Created, help tag manually.
+
 #### Show English help
 
 ```markdown
