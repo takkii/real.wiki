@@ -7,7 +7,7 @@
 ```markdown
 ・例外発生、Python 3.4以下、4.x以上。
 
-・go_straight プロジェクトからpake とpake.py を移植しました。
+・go_straight プロジェクトからpakeとpake.pyを移植しました。
 
 ・UNIX環境推奨、pynvim 0.5.0対応。
 
