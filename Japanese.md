@@ -45,7 +45,7 @@ _$HOME/real, PATH._
 Plug 'takkii/real'
 
 # 単語リストを生成します。
-cd ./.neovim/plugged/real/dict/
+cd ~/.neovim/plugged/real/dict/
 ruby ./ruby_method.rb
 
 # ログフォルダーを作成します。
