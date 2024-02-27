@@ -74,4 +74,4 @@ ruby ./dev/move.rb
 ruby ./dev/remove.rb
 ```
 
-※ 更新履歴 : 2024/02/26
+※ 更新履歴 : 2024/02/27
