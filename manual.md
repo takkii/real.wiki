@@ -39,10 +39,7 @@ Created, help tag manually.
 ```markdown
 # Use Vim-Plug, Please :PlugInstall
 Plug 'takkii/real'
-
-# create a word list.
-cd ./.neovim/plugged/real/dict/
-ruby ./ruby_method.rb
+Plug 'takkii/dict'
 
 # Create log folder
 ruby ./tools/log_folder.rb
