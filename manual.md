@@ -64,4 +64,4 @@ ruby ./dev/move.rb
 ruby ./dev/remove.rb
 ```
 
-※ Update Logs: 2024/02/26
+※ Update Logs: 2025/03/14
