@@ -53,15 +53,6 @@ set runtimepath+=~/real
 
 # In real project.
 pip3 install -r requirements.txt
-
-# Develop env (dictionary generate)
-ruby ./dev/copy_install.rb
-
-# Develop env (dictionary move)
-ruby ./dev/move.rb
-
-# Develop env (dictionary delete)
-ruby ./dev/remove.rb
 ```
 
 ※ Update Logs: 2025/03/14
