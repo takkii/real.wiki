@@ -41,12 +41,13 @@ Created, help tag manually.
 Plug 'takkii/real'
 Plug 'takkii/dict'
 
-# Create log folder
-ruby ./tools/log_folder.rb
-
 # development mode.
 cd $HOME
 git clone git@github.com:takkii/real.git
+
+# Create/Delete log folder
+cd real/tools
+ruby cleaner.rb
 
 # Add, init.vim
 set runtimepath+=~/real
@@ -55,4 +56,4 @@ set runtimepath+=~/real
 pip3 install -r requirements.txt
 ```
 
-※ Update Logs: 2025/03/14
+※ Update Logs: 2025/08/26
