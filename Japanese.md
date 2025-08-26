@@ -53,6 +53,7 @@ cd $HOME
 git clone git@github.com:takkii/real.git
 
 # ログフォルダーを作成/削除します。
+cd real/tools
 ruby cleaner.rb
 
 # init.vim等に追加
