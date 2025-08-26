@@ -7,14 +7,14 @@
 ```markdown
 ・ raise, python 3.4 and below, 4.x or higher.
 
-・ ported, pake and pake.py from the go_straight project.
-
 ・ UNIX environment is recommended, support pynvim 0.5.0.
 
 ・ real project no longer depends on config project.
 
 ・ real is independent project.
 ```
+
+~~ported, pake and pake.py from the go_straight project.~~
 
 ※ When supporting Python4, we will update the conditional branch after doing the user test.
 
