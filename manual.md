@@ -20,7 +20,7 @@
 
 ![real_ruby_method](https://github.com/takkii/photo/blob/main/images/real_ruby_method.gif)
 
-※ real-time → ruby-complete → ruby-method to changes.
+※ real-time → ruby-complete → ruby-method to changes → current python version
 
 > :h real@ja
 
