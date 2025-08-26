@@ -7,8 +7,6 @@
 ```markdown
 ・例外発生、Python 3.4以下、4.x以上。
 
-・go_straight プロジェクトからpakeとpake.pyを移植しました。
-
 ・UNIX環境推奨、pynvim 0.5.0対応。
 
 ・realプロジェクトはconfigプロジェクトに依存しなくなりました。
@@ -16,11 +14,13 @@
 ・realは独立したプロジェクトです。
 ```
 
+~~go_straight プロジェクトからpakeとpake.pyを移植しました。~~
+
 ※ Python4対応時、ユーザーテストを行った上で更新いたします。
 
 ![real_ruby_method](https://github.com/takkii/photo/blob/main/images/real_ruby_method.gif)
 
-※ real-time → ruby-complete → ruby-method
+※ real-time → ruby-complete → ruby-method → current python version
 
 表示する単語を変更しました。
 
@@ -43,13 +43,7 @@ _$HOME/real, PATH._
 ```markdown
 # init.vim等に追加後、:PlugInstallを実行。
 Plug 'takkii/real'
-
-# 単語リストを生成します。
-cd ~/.neovim/plugged/real/dict/
-ruby ./ruby_method.rb
-
-# ログフォルダーを作成します。
-ruby ./tools/log_folder.rb
+Plug 'takkii/dict'
 ```
 
 #### 開発者用
@@ -58,20 +52,14 @@ ruby ./tools/log_folder.rb
 cd $HOME
 git clone git@github.com:takkii/real.git
 
+# ログフォルダーを作成/削除します。
+ruby cleaner.rb
+
 # init.vim等に追加
 set runtimepath+=~/real
 
 # realプロジェクト内で依存ライブラリ解消
 pip3 install -r requirements.txt
-
-# 開発者環境 (辞書生成)
-ruby ./dev/copy_install.rb
-
-# 開発者環境 (辞書移動)
-ruby ./dev/move.rb
-
-# 開発者環境 (辞書削除)
-ruby ./dev/remove.rb
 ```
 
-※ 更新履歴 : 2024/02/27
+※ 更新履歴 : 2025/08/26
